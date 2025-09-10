@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF wednesday, UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraud Detection Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+    <div class="container mx-auto p-4">
+        <h1 class="text-2xl font-bold mb-4">Fraud Detection Dashboard</h1>
+        <div id="transactions" class="bg-white shadow-md rounded-lg p-4">
+            <table class="w-full table-auto">
+                <thead>
+                    <tr class="bg-gray-200">
+                        <th class="px-4 py-2">Transaction ID</th>
+                        <th class="px-4 py-2">User ID</th>
+                        <th class="px-4 py-2">Amount</th>
+                        <th class="px-4 py-2">Merchant</th>
+                        <th class="px-4 py-2">Category</th>
+                        <th class="px-4 py-2">Timestamp</th>
+                        <th class="px-4 py-2">Fraud Score</th>
+                        <th class="px-4 py-2">Fraud Status</th>
+                    </tr>
+                </thead>
+                <tbody id="transactionTable" class="text-center"></tbody>
+            </table>
+        </div>
+        <div class="mt-4">
+            <input type="text" id="userId" class="border p-2 rounded" placeholder="Enter User ID">
+            <button onclick="fetchTransactions()" class="bg-blue-500 text-white px-4 py-2 rounded ml-2">Fetch Transactions</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

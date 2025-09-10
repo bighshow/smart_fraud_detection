@@ -1,0 +1,16 @@
+transaction_id,user_id,amount,merchant,category,lat,lon,timestamp,is_fraud
+txn_001,user_001,150.75,OnlineStore,Electronics,40.7128,-74.0060,2025-09-10T15:30:00Z,False
+txn_002,user_002,2000.50,SuperMart,Groceries,34.0522,-118.2437,2025-09-10T16:05:00Z,False
+txn_003,user_003,50000.00,LuxuryShop,Jewelry,51.5074,-0.1278,2025-09-10T16:10:00Z,True
+txn_004,user_001,20.00,CoffeeHouse,Cafe,40.7128,-74.0060,2025-09-10T16:15:00Z,False
+txn_005,user_004,1500.00,ElectroWorld,Electronics,48.8566,2.3522,2025-09-10T17:00:00Z,True
+txn_006,user_002,75.25,BookShop,Books,34.0522,-118.2437,2025-09-10T17:30:00Z,False
+txn_007,user_005,300.00,OnlineStore,Electronics,35.6895,139.6917,2025-09-10T18:10:00Z,False
+txn_008,user_003,12000.00,SuperMart,Groceries,51.5074,-0.1278,2025-09-10T18:30:00Z,True
+txn_009,user_006,55.50,FastFood,Food,41.8781,-87.6298,2025-09-10T19:00:00Z,False
+txn_010,user_001,800.00,LuxuryShop,Jewelry,40.7128,-74.0060,2025-09-10T19:30:00Z,True
+txn_011,user_007,45.00,CoffeeHouse,Cafe,37.7749,-122.4194,2025-09-10T20:00:00Z,False
+txn_012,user_002,3200.00,ElectroWorld,Electronics,34.0522,-118.2437,2025-09-10T20:30:00Z,True
+txn_013,user_008,60.00,BookShop,Books,52.5200,13.4050,2025-09-10T21:00:00Z,False
+txn_014,user_005,5000.00,LuxuryShop,Jewelry,35.6895,139.6917,2025-09-10T21:30:00Z,True
+txn_015,user_009,80.00,FastFood,Food,55.7558,37.6173,2025-09-10T22:00:00Z,False
